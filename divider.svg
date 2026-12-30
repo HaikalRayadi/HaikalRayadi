@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 16" width="840" height="16">
+<style>.m{animation:r 7s ease-in-out infinite alternate}@keyframes r{to{transform:translateX(832px)}}@media (prefers-reduced-motion:reduce){.m{animation:none}}</style>
+<path d="M0 8H840" stroke="#8b949e" stroke-opacity=".3"/>
+<rect class="m" x="0" y="4" width="8" height="8" fill="#f2b84b"/>
+</svg>
